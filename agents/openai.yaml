@@ -1,0 +1,4 @@
+interface:
+  display_name: "即梦治愈水墨小品提示词"
+  short_description: "把主题转成留白水彩漫画海报的即梦生图提示词与文案建议"
+  default_prompt: "使用 $jimeng-warm-ink-prompt，把我的主题写成可直接用于即梦的生图提示词。"
